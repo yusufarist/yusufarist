@@ -1,32 +1,20 @@
-<table>
-  <tr>
-    <td valign="top" width="52%">
-      <h3>Hi there <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="26px"> I'm Arist 🧑🏻</h3>
-      <p align="justify">
-        I am a bachelor graduate with a Data Science specialization and I have passionate about Big Data, Artificial Intelligence, Machine Learning, and Natural Language Processing. I have been in several training programs in an internship or boot camp that focus on the field of Data Science.
-      </p>
-      <h3>⭐ Popular Repositories</h3>
-      <table>
-        <tr>
-          <td>🎓 <b>Courses</b></td>
-          <td><a href="https://github.com/yusufarist/DQLab">DQLab</a> · <a href="https://github.com/yusufarist/Dicoding">Dicoding</a> · <a href="https://github.com/yusufarist/Progate">Progate</a></td>
-        </tr>
-        <tr>
-          <td>⚙ <b>Projects</b></td>
-          <td><a href="https://github.com/yusufarist/Rock-Paper-Scissors">Rock Paper Scissors</a> · <a href="https://github.com/yusufarist/Interactive-Machine-Learning-Dashboard">Interactive ML Dashboard</a></td>
-        </tr>
-        <tr>
-          <td>📝 <b>Articles</b></td>
-          <td><a href="https://github.com/yusufarist/Data-Science-Guide">Data Science Guide</a> · <a href="https://github.com/yusufarist/Data-Science-Learning-Path">Data Science Learning Path</a></td>
-        </tr>
-      </table>
-    </td>
-    <td valign="top" width="48%" align="center">
-      <img src="https://github.com/yusufarist/github-stats-transparent/blob/output/generated/overview.svg"><br>
-      <img src="https://github.com/yusufarist/github-stats-transparent/blob/output/generated/languages.svg">
-    </td>
-  </tr>
-</table>
+# Hi there <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="30px"> I'm Arist 🧑🏻
+
+<p align="justify">
+  I am a bachelor graduate with a Data Science specialization and I have passionate about Big Data, Artificial Intelligence, Machine Learning, and Natural Language Processing. I have been in several training programs in an internship or boot camp that focus on the field of Data Science.
+</p>
+
+<p align="center">
+  <img src="https://github.com/yusufarist/github-stats-transparent/blob/output/generated/overview.svg">
+  <img src="https://github.com/yusufarist/github-stats-transparent/blob/output/generated/languages.svg">
+</p>
+
+## ⭐ Popular Repositories
+
+| 🎓 Courses | [DQLab](https://github.com/yusufarist/DQLab) · [Dicoding](https://github.com/yusufarist/Dicoding) · [Progate](https://github.com/yusufarist/Progate) |
+|:--------|:--------------------|
+| ⚙ Projects | [Rock Paper Scissors](https://github.com/yusufarist/Rock-Paper-Scissors) · [Interactive ML Dashboard](https://github.com/yusufarist/Interactive-Machine-Learning-Dashboard) | 
+| 📝  Articles | [Data Science Guide](https://github.com/yusufarist/Data-Science-Guide) · [Data Science Learning Path](https://github.com/yusufarist/Data-Science-Learning-Path) | 
 
 ## 📃 Latest Articles
 

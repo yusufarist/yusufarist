@@ -8,7 +8,7 @@
 
 <!-- ## 👁‍🗨 Visitors Count -->
 
-![Visitor Count](https://profile-counter.glitch.me/{yusufarist}/count.svg)
+![Visitor Count](https://komarev.com/ghpvc/?username=yusufarist&color=blue)
 
 <img align='right' src = "https://github.com/yusufarist/github-stats-transparent/blob/output/generated/languages.svg">
 

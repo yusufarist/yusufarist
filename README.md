@@ -1,23 +1,22 @@
 # Hi there <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="30px"> I'm Arist 🧑🏻
 
-<img align='right' src = "https://github.com/yusufarist/github-stats-transparent/blob/output/generated/overview.svg">
-
 <p align="justify">
   I am a bachelor graduate with a Data Science specialization and I have passionate about Big Data, Artificial Intelligence, Machine Learning, and Natural Language Processing. I have been in several training programs in an internship or boot camp that focus on the field of Data Science.
 </p>
 
-<br clear="right"/>
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github.com/yusufarist/github-stats-transparent/blob/output/generated/overview.svg">
+  <img src="https://github.com/yusufarist/github-stats-transparent/blob/output/generated/languages.svg">
+</p>
 
 ## ⭐ Popular Repositories
-
-<img align='right' src = "https://github.com/yusufarist/github-stats-transparent/blob/output/generated/languages.svg">
 
 | 🎓 Courses | [DQLab](https://github.com/yusufarist/DQLab) · [Dicoding](https://github.com/yusufarist/Dicoding) · [Progate](https://github.com/yusufarist/Progate) |
 |:--------|:--------------------|
 | ⚙ Projects | [Rock Paper Scissors](https://github.com/yusufarist/Rock-Paper-Scissors) · [Interactive ML Dashboard](https://github.com/yusufarist/Interactive-Machine-Learning-Dashboard) | 
 | 📝  Articles | [Data Science Guide](https://github.com/yusufarist/Data-Science-Guide) · [Data Science Learning Path](https://github.com/yusufarist/Data-Science-Learning-Path) | 
-
-<br clear="right"/>
 
 ## 📃 Latest Articles
 
